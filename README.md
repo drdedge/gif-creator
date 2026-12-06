@@ -1,5 +1,7 @@
 # Email GIF Creator
 
+> **Status: retired (2025).** Kept for reference; not maintained.
+
 Transform your long demo videos into short, engaging GIFs perfect for email campaigns and presentations.
 
 ## What This Tool Does
